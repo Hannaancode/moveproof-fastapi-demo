@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoveProof — FastAPI Test</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script defer src="/static/app.js"></script>
+</head><body>
+<header class="top"><div class="brandmark" aria-hidden="true">⌂</div><div><strong>MoveProof <span>Qatar</span></strong><small>FastAPI demonstration</small></div><span class="local-pill">TEST DEMO</span></header>
+<main class="layout">
+<section class="intro"><p class="eyebrow">Practice project · not the live coursework app</p><h1>Test an inspection through FastAPI</h1><p>Edit the fields, send the inspection to a Python backend, and see which conditions or evidence require attention. When hosted online, inspection JSON is sent to the demo server for validation; it is not stored. Do not enter private information.</p></section>
+<div class="grid">
+<section class="panel">
+<h2>Inspection input</h2>
+<label for="property">Property</label><input id="property" maxlength="100" value="Al Sadd Apartment (test data)" required>
+<label for="type">Inspection type</label><select id="type"><option value="move-in">Move-in</option><option value="move-out">Move-out</option></select>
+<div class="section-title"><h3>Rooms & items</h3><button type="button" id="add-item" class="outline small-btn">+ Add item</button></div>
+<div id="items"></div>
+<div class="actions"><button type="button" id="validate" class="primary">Send to FastAPI</button><button type="button" id="load-example" class="outline">Reload sample</button></div>
+<p class="hint" id="connection">Checking FastAPI connection…</p>
+</section>
+<section class="panel results-panel"><h2>FastAPI response</h2><div id="result"><div class="empty">Click <strong>Send to FastAPI</strong> to validate the inspection.</div></div>
+<div class="endpoints"><h3>Endpoints to try</h3><code>GET /api/health</code><code>GET /api/sample</code><code>POST /api/validate-inspection</code><a href="/docs" target="_blank" rel="noreferrer">Open interactive Swagger API docs ↗</a></div>
+</section>
+</div>
+<footer>This demo validates temporary JSON only. Existing MoveProof records on your PC are never read or changed.</footer>
+</main></body></html>
